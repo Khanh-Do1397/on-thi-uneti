@@ -1,4 +1,4 @@
-# Ôn thi Viên chức UNETI
+# Ôn thi Viên chức
 Tài liệu của file hiện tại bao gồm:
 
 ## Phần A — Pháp luật viên chức (`01-phap-luat-vien-chuc/`)
@@ -29,19 +29,6 @@ Tài liệu của file hiện tại bao gồm:
 | 26_2026_TT-BGDDT | TT 26/2026 **Chuẩn nghề nghiệp giảng viên đại học** | 09/4/2026 | |
 | 31_2026_TT-BGDDT | TT 31/2026 Mã số, bổ nhiệm chức danh và xếp lương nhà giáo | 14/4/2026 | |
 | 03_2026_TT-BGDDT | TT 03/2026 **Quy tắc ứng xử của nhà giáo** | 30/01/2026 | |
-| 20_2020_TT-BGDDT | TT 20/2020 Chế độ làm việc của giảng viên | 11/9/2020 | ⚠ Văn bản cũ; cần kiểm tra đã có thông tư mới thay thế theo Luật Nhà giáo chưa |
-| 40_2020_TT-BGDDT | TT 40/2020 Mã số, tiêu chuẩn chức danh giảng viên | 12/12/2020 | ⚠ **Gần như hết hiệu lực**: Điều 3, 5, 6, 7 bị TT 26/2026 bãi bỏ; Điều 2, 8, 9, 10 bị TT 31/2026 bãi bỏ. **Không soạn câu hỏi.** |
 | 43_2019_QH14 | **Luật Giáo dục** số 43/2019/QH14 | 01/7/2020 | Đã được sửa đổi bởi Luật 123/2025 (bãi bỏ nhiều điều về nhà giáo). Chỉ soạn câu từ các điều không bị sửa. |
 
-## Phần D — Thông tin về Trường (`04-thong-tin-truong-uneti/`)
 
-| File | Nội dung | Ghi chú |
-|---|---|---|
-| Thông tin chung về trường.md | Lịch sử hình thành, sứ mạng, tầm nhìn, giá trị cốt lõi | Do bạn cung cấp |
-| (van-ban-da-trich) thong-tin-bo-sung-tu-web.md | Ban Giám hiệu, Đảng ủy, cơ sở, kiểm định | Tra cứu uneti.edu.vn ngày 30/11/2026 |
-
-## ⚠ Phát hiện quan trọng về đề thi
-Theo **Điều 62 khoản 9 NĐ 259/2026**, tuyển dụng viên chức là nhà giáo thực hiện theo pháp luật về nhà giáo. **Điều 7 NĐ 93/2026** quy định vòng 1 thi tuyển nhà giáo gồm:
-- Phần I – Kiến thức chung: 60 câu, 60 phút, về **pháp luật nhà giáo**, chủ trương đường lối của Đảng, chính sách pháp luật ngành Giáo dục, vị trí việc làm dự tuyển.
-- Phần II – **Ngoại ngữ: 30 câu, 30 phút** (nếu vị trí yêu cầu; được miễn nếu có bằng phù hợp).
-- Đạt khi đúng từ 50% **mỗi phần**. Vòng 2 là thực hành sư phạm.
